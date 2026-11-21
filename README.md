@@ -38,6 +38,15 @@ The SailfishOS Community Team is on Liberapay:
 
 [Using Muoto](docs/guide.md) — apply themes, display density, restore, and other app features.
 
+## Download
+
+RPMs are attached to the [GitHub releases](https://github.com/fravaccaro/harbour-lappu/releases/latest).
+
+### Harpoon
+Open Harpoon and scan:
+
+<img src="docs/add-to-harpoon.png" alt="Harpoon QR code" />
+
 ## Download theme packs
 
 Download theme packs from [OpenRepos](https://openrepos.net/tags/themepack).
