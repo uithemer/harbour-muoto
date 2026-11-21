@@ -40,7 +40,7 @@ The SailfishOS Community Team is on Liberapay:
 
 ## Download
 
-RPMs are attached to the [GitHub releases](https://github.com/fravaccaro/harbour-lappu/releases/latest).
+RPMs are attached to the [GitHub releases](https://github.com/uithemer/harbour-muoto/releases/latest).
 
 ### Harpoon
 Open Harpoon and scan:
